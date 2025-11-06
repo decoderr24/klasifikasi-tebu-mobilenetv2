@@ -13,7 +13,8 @@ dataset/
 
 # Model yang sudah dilatih (biasanya berukuran besar)
 *.h5
-
+*.keras
+*.zip
 # Folder output/hasil (opsional, biasanya tidak perlu di-version control)
 result/
 
