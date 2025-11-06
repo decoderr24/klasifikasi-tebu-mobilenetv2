@@ -16,3 +16,9 @@ dataset/
 
 # Folder output/hasil (opsional, biasanya tidak perlu di-version control)
 result/
+
+#folder model
+model/
+
+
+HF_Token/
